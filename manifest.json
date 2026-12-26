@@ -100,7 +100,7 @@
 },
 {
 "path": "听我口令-win64/听我口令.exe",
-"sha256": "a6090521659df96ef8b6e112241b8205cc41b19f2a57d0130eca59370a944650",
+"sha256": "e7e48af167ac6e4766b990cd85100c10b4599e43e56336445375d282623cdab7",
 "size": 250922496,
 "base": "6c5e608d5ad6aabc47d95d1ff1769187f511c8d25a3c825ea8c06f47a2063391",
 "patch": [
@@ -120,8 +120,8 @@
 },
 {
 "path": "听我口令-win64/游戏说明.txt",
-"sha256": "3e17ace5e90eb671cd61a4af9c3b689f8ebb9dfdfbbe5a8b5106a677dedbde10",
-"size": 6434
+"sha256": "254ff737018885bc104753b0f7af8decaacb337f961c95f0bdc2591c79363b51",
+"size": 4044
 },
 {
 "path": "听我口令-win64/第三方说明.txt",
@@ -410,7 +410,7 @@
 },
 {
 "path": "听我口令-win64/resources/app/package.json",
-"sha256": "7c3e4c90ae8b7a34a5d592b08cfaccc50e73f9bc30644d3f0547775f550953aa",
+"sha256": "461970ab790bb6ef41cacad073061a8105e5ce7c40b37651023dcdda37f3d701",
 "size": 155
 },
 {
@@ -480,8 +480,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/style.css",
-"sha256": "3a42009aac70fbcabb141ecaecb8686e5891d9f73e09af96469cae17dd72b99c",
-"size": 34930
+"sha256": "40be628219fe6155551fec6cb47414a0a4c424c29ca433769f53112a1607708a",
+"size": 39335
 },
 {
 "path": "听我口令-win64/resources/app/game/assets/barn.png",
@@ -900,8 +900,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/commander.js",
-"sha256": "9f9075fee8bb141b35038983f02be9f5807c214dc9c5b5552201fcb8a21be64b",
-"size": 49116
+"sha256": "2b734d4d4b4ae2a4b95cab514873c4ffcdd9b30f87f77ac713f91ff6c88c009c",
+"size": 57937
 },
 {
 "path": "听我口令-win64/resources/app/game/src/effects.js",
@@ -910,13 +910,13 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/enemy.js",
-"sha256": "137d57c0c2962c5c4b1b3d3616f0f3540b3a3e4809ea9f570f51060765771bc9",
-"size": 7510
+"sha256": "b486baf728169f3d08a126c991c8b967ce3c025ae5d1beb4031a618952ff2a8a",
+"size": 7605
 },
 {
 "path": "听我口令-win64/resources/app/game/src/main.js",
-"sha256": "d39d7cd5f9297ad7f112cc5c865e2c058bb60ff8b072ee7f868a7d5ac80ba5a9",
-"size": 53121
+"sha256": "2d70c84e91467f2d9c765733dd35426ae8ada8a065da22c4ea7a5c14c9499e07",
+"size": 59965
 },
 {
 "path": "听我口令-win64/resources/app/game/src/map.js",
@@ -930,8 +930,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/nlu.js",
-"sha256": "2ab666c3e29cf84e74dca784829a85dd64930d9d20edcf295f563519e1f3dbf6",
-"size": 62780
+"sha256": "0be84e1c8d9e3c4dc4a8c1c14590ba53ed8439cff8262ced822ec53d08287fd5",
+"size": 62846
 },
 {
 "path": "听我口令-win64/resources/app/game/src/pinyin.js",
@@ -950,8 +950,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/staff.js",
-"sha256": "4904b7ca7b83240dc4ba1ab6832763afb032b651e355ee23d871d268083baf2a",
-"size": 24191
+"sha256": "796b973ce3c69af5a3963772c5130146c5e7b6b843ee74ec7cd6e176c9045b12",
+"size": 24975
 },
 {
 "path": "听我口令-win64/resources/app/game/src/terrain.js",
@@ -982,6 +982,11 @@
 "path": "听我口令-win64/resources/app/game/src/enemy/mission.js",
 "sha256": "f710e2e2ba7f6b248c6bf8b93c41fb5678a478a6ceb65094bfe5f58a4901369a",
 "size": 12046
+},
+{
+"path": "听我口令-win64/resources/app/game/src/enemy/negotiation.js",
+"sha256": "17d46d9532559eb2ba7412647b1e447e456e1d3a005fb0635b8657e17a73f1c8",
+"size": 7180
 },
 {
 "path": "听我口令-win64/resources/app/game/src/enemy/operations.js",
@@ -1075,8 +1080,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/campaign.js",
-"sha256": "443b74d254b91581b136f2f8e6e349dc8a759130480fe7ac256b2ff617bbe67d",
-"size": 11826
+"sha256": "f664e4356bf325af76df6d09db7cc6d50a0ae8e9ab43ace256900c60b23872a0",
+"size": 11854
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/checkpoint.js",
@@ -1095,8 +1100,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/conquest.js",
-"sha256": "6a4a4548397c64d91f01135896ed3fa6cbdaf407c30361a0f86f6f67e33c2b97",
-"size": 4638
+"sha256": "2a0f68e93f541781c79560662794058c4a9ba22aba9221d8650d352f5136011c",
+"size": 5070
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/convoy.js",
@@ -1110,8 +1115,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/dispatch.js",
-"sha256": "4df9de82f3460812d3726955bc2f9a2cf98b0cd97fadfc8ed68e8178c5be8e6f",
-"size": 7763
+"sha256": "5efa691fecde6d235726f9ebaa91df562156f9370b943311d6aafcb93049c2a0",
+"size": 8634
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/formation.js",
@@ -1145,8 +1150,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/index.js",
-"sha256": "89e2673ffad5ca08358a04d9a4148567b43e05ad8c3b97aae2452c9cead5c00a",
-"size": 9260
+"sha256": "07cba66e05fe17a3b0530a07d9dfeab9ea9c2717706dcd3ea652268bd666e8e1",
+"size": 9354
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/missile.js",
@@ -1165,8 +1170,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/radio.js",
-"sha256": "f0efce7225674885efee98a16f513c7fb04280af7d93e3ab9738184319baae4a",
-"size": 4663
+"sha256": "24cfeef68a6cbaa7b78e765f8762f09e768d11370c45d9f387b3900a6ffcaf47",
+"size": 4953
 },
 {
 "path": "听我口令-win64/resources/app/game/src/modes/reserves.js",
@@ -1180,8 +1185,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/sound/bank.js",
-"sha256": "25e603715d178649db5e503b0719838e58c37af9267cd7b599ff24d749105edd",
-"size": 13059
+"sha256": "289e92c3905e9d23a611c5b0d370596070d100037197e1e2276020f35bf6d8e2",
+"size": 14908
 },
 {
 "path": "听我口令-win64/resources/app/game/src/sound/display.js",
@@ -1190,8 +1195,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/sound/index.js",
-"sha256": "38f80d79b7d82666167f0ac2600c93a108037a6371a82c07d84820ed717a7ef1",
-"size": 17445
+"sha256": "19cfbfdadfcb7b0ef0322699fba28da307f7e472f5735677b5393f609540dc9d",
+"size": 18465
 },
 {
 "path": "听我口令-win64/resources/app/game/src/sound/offline.js",
@@ -1200,8 +1205,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/sound/synth.js",
-"sha256": "e61255b0c0ab06c93e3163cef2f2c783487d75505102b5459f2fff80d27aa54c",
-"size": 5160
+"sha256": "94b1318061cca0c6ee593484cb8e2277422ba1bf496c6df1d609eaea49e3c3d1",
+"size": 5424
 },
 {
 "path": "听我口令-win64/resources/app/game/src/theater/lines.js",
@@ -1225,8 +1230,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/audio.js",
-"sha256": "69378b3a97ea45f817037911ad63bb37e7540551c7e56c631b712906f7f21b00",
-"size": 6392
+"sha256": "af15645143b03c39a11e5adf854de675b91d90a4fe9680ff8790924b94756d01",
+"size": 8361
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/battlegroup.js",
@@ -1250,13 +1255,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/decision.js",
-"sha256": "db51e07d95342723408bf335e161c45c0b8e3b0607c1b4f56efb1561446a7937",
-"size": 8396
+"sha256": "08fbc84294081ad537055ac06f565126fea686c0b4dad9b810af49cb88d808aa",
+"size": 12026
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/diagnostics.js",
 "sha256": "c8b7b4deb7fcb34515f64b7a7aadd80da045b5206fa0c5f01a67429b13860895",
 "size": 1848
+},
+{
+"path": "听我口令-win64/resources/app/game/src/ui/diary.js",
+"sha256": "9279720880c8a9cee84371ec1839effde8a82865d653b2057ff13b0f749e4a04",
+"size": 7459
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/direct.js",
@@ -1275,18 +1285,23 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/geometry.js",
-"sha256": "44371eda8cc6c29733c53ad16df277e5125742f0eff2679ef9d9589ed1ca329f",
-"size": 12992
+"sha256": "7eb070e25e02fda7bb49380d376486a9f088b4808c6a61d893d384b3e2f30601",
+"size": 14209
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/guide.js",
-"sha256": "99c07462de256a564dcd837d9f78303f517015a9486732ce40b19c260ad24508",
-"size": 3930
+"sha256": "ddc3817691aa7dd0854d856156d46a2225a709163a7aac79372b813ffed5d797",
+"size": 4503
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/icons.js",
 "sha256": "075e0f6effba315c4b5653e50e9fbd655197c34874e622b6ad4b5d68dbe7fba0",
 "size": 3934
+},
+{
+"path": "听我口令-win64/resources/app/game/src/ui/identity.js",
+"sha256": "47f3a528e950cb180094a2d2aef4df8b5a82549502fe28d0db26317fcc011d6a",
+"size": 516
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/impacts.js",
@@ -1310,13 +1325,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/menu.js",
-"sha256": "b33a52d46d874d24cd68de247499b59576d7cadb8ef6f1b6faabec3fe76d3a65",
-"size": 13276
+"sha256": "9beef545eef3e878742402efe7003bb29ab140b80a6076f334433e1deb335f7c",
+"size": 15756
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/minimap.js",
 "sha256": "f0d47d1aabb52e8a88be0f1957cf12a385c8223e550648899513e259d443c3ba",
 "size": 4992
+},
+{
+"path": "听我口令-win64/resources/app/game/src/ui/moments.js",
+"sha256": "1f8f2b3d468c96928131256e5ff4677db19717530131235b70123f732fb51ed9",
+"size": 8533
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/orders.js",
@@ -1330,8 +1350,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/personnel.js",
-"sha256": "068f63bb4dde008ececbfae095d5fcac7ba97e48281d38a313c1b186dc17966f",
-"size": 5922
+"sha256": "b41a95d49dab4420c99b3fc8ada33e689a0a96d1c8f002ded62cb64bb4b311c4",
+"size": 5857
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/picking.js",
@@ -1350,13 +1370,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/preferences.js",
-"sha256": "2e6298e120c8cf82b542a319b53b28c5713e4bd8c9b7256266e56062f92a5a35",
-"size": 2035
+"sha256": "cd2282a942db65f20c7b78aa8cda4a27d4298ca432b283f599339048089b0abb",
+"size": 2055
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/radio.js",
-"sha256": "66dd938754cd6d68c8d9848d9760ae9dbf191887a734f8a4e440739a907a61b9",
-"size": 13606
+"sha256": "38e4e366dade0088973f4c298eea5b9ba5fb3082449e907896303034d8cafe1b",
+"size": 13719
+},
+{
+"path": "听我口令-win64/resources/app/game/src/ui/sayings.js",
+"sha256": "05db03d0e5a1ac7875cfbe1fe142c61dc13aac8a5636af8af85cb8f4cf258dc5",
+"size": 3021
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/scouting.js",
@@ -1365,13 +1390,23 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/speechPins.js",
-"sha256": "cdbf021b48f5fe379fb660229f13c71c9a039b7345c51c1f3ade7f4bf104d55c",
-"size": 5343
+"sha256": "e93dde1f45a2ea91cd8ad2eda0c0faf304ee2519897494ccf7bba71c14e45e2f",
+"size": 6058
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/staffMap.js",
 "sha256": "a0287d6082a63f884a601ec91ef716dbe86f094801d995639cc98511f9baa71c",
 "size": 11601
+},
+{
+"path": "听我口令-win64/resources/app/game/src/ui/stories.js",
+"sha256": "e9b592d0c90d644ad3cb60dba08e1354e58d2aba127945a04be47f3e3442a8e8",
+"size": 5477
+},
+{
+"path": "听我口令-win64/resources/app/game/src/ui/truce.js",
+"sha256": "9109b4d853837b2a1cef0163c0afada87c75c150056a3b4a24ebf11fc81306a1",
+"size": 2333
 },
 {
 "path": "听我口令-win64/resources/app/game/src/ui/visibility.js",
@@ -1555,8 +1590,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/atmosphere.js",
-"sha256": "ab234dcfd38beaded8c65f833ecc2ef3216ae296a29e8866d97a6e008dffe0e0",
-"size": 4226
+"sha256": "468c3d5a2fb98dc1e4e8a5151dff168237495a43d5df26090cbe2394e81cc7b5",
+"size": 4396
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/bake.js",
@@ -1565,18 +1600,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/buffers.js",
-"sha256": "0c19299574d92748baf38f485802954002b2d0d4082f43f7efb988e0ec5cb458",
-"size": 2692
+"sha256": "ca8cf9623e0ba8bfdfc393e58d28d2934d141cf60aa358c9642b156e219c71a9",
+"size": 2744
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/camera.js",
-"sha256": "64e81a2a2d78e3b48f40772c31c171b4fd82e007fa47e3c9bdc2805203d5a73a",
-"size": 13128
+"sha256": "537dda2e9b9152d7c72cdf31cea3260c190f6df97f5d559db12df420c5e8b58f",
+"size": 15437
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/climate.js",
-"sha256": "c88efbe345807dd656e02d840113268668b13ef1253feda7fb343188b640bc2d",
-"size": 1342
+"sha256": "1970f44f4aad799d7380ba1608fd048b8df17f9d39e924b1277feedbd4558e89",
+"size": 3123
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/cover.js",
@@ -1584,24 +1619,34 @@
 "size": 4101
 },
 {
+"path": "听我口令-win64/resources/app/game/src/view3d/cutaway.js",
+"sha256": "e3594ac243ea0ec4375d7dcc923bbd012f34c1d46eaf316f8b70eae1a6490e72",
+"size": 8966
+},
+{
 "path": "听我口令-win64/resources/app/game/src/view3d/fog.js",
-"sha256": "54fdf4925ab16063ec142b6af59f4c776bd630614aaa3c86fb0aad6e53fba1ac",
-"size": 3620
+"sha256": "51d4a097f56c0e8ce31caf7dc2e84d0248423bc5d0d4ddba925dfcff9162e317",
+"size": 3576
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx3d.js",
-"sha256": "f6ee9442f4845f54505de13663d65f7b5182f3b28da716141ba52082dab0df71",
-"size": 21015
+"sha256": "137f1b74adbb6c842e82c1a3d1b662549bc7b8b915468179c4378f16c6de9966",
+"size": 23246
+},
+{
+"path": "听我口令-win64/resources/app/game/src/view3d/grain.js",
+"sha256": "30d32d5ba6141e72fc3d6f51c688765838bf11320e00d846378fe2df217cfb08",
+"size": 821
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/index.js",
-"sha256": "25a41ac4c2ceaab3e6518dcf43be56485d635ddf8754def9279d314207c06c67",
-"size": 9051
+"sha256": "1e74560eb96f85e689e04706fe7e80ad69b10e148aae68ce9ce9c808a47aec8f",
+"size": 9382
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/light.js",
-"sha256": "138d8b10c05d40ad7e701487aa4645fe3ceb5533ead1fd0893029dfcecb80df9",
-"size": 21900
+"sha256": "760dd0397e3837c18fab5ddf2f16879a40a66e7422ce66d16e997c867882da4f",
+"size": 25096
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/load.js",
@@ -1615,18 +1660,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/occlusion.js",
-"sha256": "e74bc81e2296a4cf73e8d2178a86c709accff6d126ea339a1a188e20b614259a",
-"size": 12996
+"sha256": "01e7f1c7e18d1151063219abb98714cead5968d6a1d8147ce808b390859c2fa8",
+"size": 14157
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/overlay.js",
-"sha256": "28f1f67df0f8bb875c2c44ad843742519f5f8981a7c1d75dcf97dfc08307dd10",
-"size": 7450
+"sha256": "af652d146d6208ff8c9a7b0e88168e2492eb288b35e0feecd509b43ac6d5f028",
+"size": 8109
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/portrait.js",
-"sha256": "e175d22290de4d65883e9c0cd5a623abfbebf44370fbb4236b2b58f6a487ceb6",
-"size": 6951
+"sha256": "4a21773b2c1a00d89b308d2b84658ec50d798af034f42bf44ebb06a143692326",
+"size": 6420
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/post.js",
@@ -1640,8 +1685,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/quality.js",
-"sha256": "d3024c2a7ac43a617a1750ee178d4abd2d17d6f845f484e387077b39f491b82c",
-"size": 5019
+"sha256": "ec7d7bc3c0c2a53eb09285b09170b10f76958735ac05aff79170ea321f88991d",
+"size": 6133
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/routes.js",
@@ -1654,24 +1699,29 @@
 "size": 3016
 },
 {
+"path": "听我口令-win64/resources/app/game/src/view3d/snapshot.js",
+"sha256": "ca03702b33142891065c47c1fa7687da12e448e9b935eeced1524d029a624a80",
+"size": 3034
+},
+{
 "path": "听我口令-win64/resources/app/game/src/view3d/staging.js",
 "sha256": "e50b516055d645d8c4375c4b85b6b3c2514eb6ca27b8ad471ee83f856af7ccc3",
 "size": 2501
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures3d.js",
-"sha256": "34580a42b7e2ccb06e4950c55647a5bd56c0d775b07f917c4be4186b7ccb1773",
-"size": 15265
+"sha256": "43756182bf7470300c62b7afcbef589c7d8218efe95012814aa008d2e4f6925b",
+"size": 15547
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain3d.js",
-"sha256": "caf9eff58e274bcd7af44e4620536ba0354fb730a5e6c5141ff1f2290562b736",
-"size": 3873
+"sha256": "87aed1f8d1a4b0ba0d7b5bd3e758b43b1938845b67e4bb4d1cdcf97ce338fe09",
+"size": 5688
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units3d.js",
-"sha256": "eb2f512f6aa46bdbe5ed738eb11442677d997e37ac2cbac392a47083f122a862",
-"size": 19907
+"sha256": "b62601c824495186327202ef41ee432240b6390760354bf181a052a45f3293fd",
+"size": 24978
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/warmup.js",
@@ -1680,53 +1730,53 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/blast.js",
-"sha256": "db4a5bde6bb1763f6236d434eceb4d0693c76020ec970f2f282bc70593a79058",
-"size": 10596
+"sha256": "3006725b1da0cf13a39cef08518753188cb1c20b5402fc28269615988cfb8d85",
+"size": 16223
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/campaign.js",
-"sha256": "713e84d6c48749603b5a80756281e29e887380ddb61f94a959b24e0d4a2199f2",
-"size": 9957
+"sha256": "4301a5becf0a7be7932f7c3e1a90a1b1b51e5b6c584cb8bcbe74407225da8348",
+"size": 10246
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/combat.js",
-"sha256": "017c54950adbe4d9b03460e121d890647b15cf284e3201d118c5e7d39a0c7361",
-"size": 15545
+"sha256": "7f19b7599b1de205bc0b170fe4123bfc38ee63eaabf925ce6fa0db857ac3edb2",
+"size": 15864
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/marks.js",
-"sha256": "823aeb9eacc87b7bacfe26c3d04ae1193821b4e0e186ce1d7af0d7a0685e2703",
-"size": 16298
+"sha256": "907a03bb6f763f5a05bdbcfc245e2713dbe8e966c145a4880034520b07f21228",
+"size": 20280
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/night.js",
-"sha256": "fc0c930870fd1a527bbea5915965dc410f3c3fc4013e945024ec966a2ad8df1a",
-"size": 4053
+"sha256": "6ab20630f2f38e60991454a29a2d0fd787bacbd5126cb9d8d4aeddafb2f1eeb7",
+"size": 3948
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/particles.js",
-"sha256": "ab5c0cb5185d69c35c5cef590104935346aa402558d604dd6e2a43f74dad0f10",
-"size": 10065
+"sha256": "82f201430e56385f32af4cc703b8e7056f95981ce1233f9e3f33dfc528c4fc07",
+"size": 12031
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/screen.js",
-"sha256": "25d94a79723be29c4afcd85b7fbbe6433b22deee459f16a9c7877cb1b9f3d09f",
-"size": 1304
+"sha256": "da7e2e2920e2e064329d16e7dab81a512eac1a0fed448880f52e67e9d1e20500",
+"size": 1471
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/seasons.js",
-"sha256": "2b98e64ab9c73cff970dbcc524869a34ebac3337b17f69326232f3c039aa9478",
-"size": 5717
+"sha256": "d701602db861babee6ec40bac016b3ab5108220042e1a6e83365ab2588caa340",
+"size": 6379
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/sprites.js",
-"sha256": "c725ae4cba584c38066c9a197abf1da58838705077d33a0fd65a646e424f5acf",
-"size": 8267
+"sha256": "22a51a109199330a8fbe8aa9a1f82a3889dfc1349a240960f85bdf56381509cc",
+"size": 8966
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/fx/weather.js",
-"sha256": "bdfb2d57196b13093c965314ab2f2335e1c1e1047d5a9136ed990459c256b1f7",
-"size": 5175
+"sha256": "bcd0aa71f56a882523c8bac731a9613d6fc1239a4bbf1158a20fe4d5d068b49d",
+"size": 5639
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/adobe.js",
@@ -1735,8 +1785,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/bridge.js",
-"sha256": "a9708734349118d76ecf08499945a5e66b9a69544283115d02a490fe79e49fad",
-"size": 9155
+"sha256": "26a4bf54369081eca5804e9e5fa3b3ed9a593a2d4397beb8231a774a7647c679",
+"size": 11286
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/buildings.js",
@@ -1775,8 +1825,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/districts.js",
-"sha256": "ec40eae1725fcdd041589383abee4509c217e1f78527368f86a538fb859da321",
-"size": 4622
+"sha256": "77efd6a32acf1fea60de6928ac4e470c5b37870abb02059be945502a75642f79",
+"size": 4946
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/fieldworks.js",
@@ -1815,8 +1865,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/life.js",
-"sha256": "e2e8c6c4f451e6d8de284f3a31af2fa17c73ab984c762c42bea1bb15f1888b2f",
-"size": 14796
+"sha256": "95f408a5ad3bd0eec7c8cce8cba4e477e70db51469a591f8b56a7691afe46bb0",
+"size": 16693
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/localLife.js",
@@ -1840,8 +1890,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/siting.js",
-"sha256": "56b4e8f5afcaa93b7876e823c4b54b983a7250243d8e2a4fb7e68020fcbb915e",
-"size": 3848
+"sha256": "fd11eb504492bc747ba75633542770cddae439867280126b4c244c5a251250a7",
+"size": 6233
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/steelLife.js",
@@ -1850,8 +1900,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/surfaces.js",
-"sha256": "ece46d211981c4c6296d38bf3617185454483e70ddd9bf326a3fe6dc7563c94f",
-"size": 17264
+"sha256": "5e3ae615532591240ae0cee47a5f60da14567d303f9a00e1a76c6500ac87ffcc",
+"size": 18438
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/structures/transit.js",
@@ -1864,9 +1914,14 @@
 "size": 5761
 },
 {
+"path": "听我口令-win64/resources/app/game/src/view3d/structures/vignettes.js",
+"sha256": "7cfa34407f4feaf695eca5601e28511ddd421c860def1a2d7550ba05bb066071",
+"size": 12335
+},
+{
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/climate.js",
-"sha256": "12ada8c97cba8c8fa8235908c315f2413f2f2f64fa9f567323538ff27bd7e1d3",
-"size": 9725
+"sha256": "95b63e582fb101e49d3ec084ce9db0b645562fab976654457833fa2b8a31facc",
+"size": 9854
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/landscape.js",
@@ -1880,23 +1935,23 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/plantMaterial.js",
-"sha256": "937a3abb6d48358f46dd2198dc4d256df8a79120505a37d351c6b096d7cebef3",
-"size": 7245
+"sha256": "504d290e7c94021938fee49b9c4a757f2ce3000e470e32ccfa71cbac3f48eceb",
+"size": 7735
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/plants.js",
-"sha256": "bf8ab9e1a230ed4ba895459d2f87e798aa779fbfb3c692668ddaf7d3297d7ed7",
-"size": 16539
+"sha256": "18b65c9077829ef1611475f8a28876e266052df15d0bd91b631a7756807c2133",
+"size": 17950
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/sea.js",
-"sha256": "3d71f45ce9865b75b94da188209f3b1ae259067f192d0e68062e9b9016146412",
-"size": 6228
+"sha256": "ca3b50bed66100818e3d1a907abadb9bfa36d3f1dec548aa9ea8daef6fc25993",
+"size": 6333
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/surfaces.js",
-"sha256": "31f315ccb903af0d79d4586b1b275e151ef9a2529e48fb13b040ad9d43009bfa",
-"size": 13307
+"sha256": "7340c3b6bfbebf1df54ec01c1b05aaad24212ed43e262f9683522dac817e167d",
+"size": 15212
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/textures.js",
@@ -1905,8 +1960,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/vegetation.js",
-"sha256": "a8eb74c8c286ce7f7fdd43515f472c069a753aa829a9377b054c26de74398009",
-"size": 28326
+"sha256": "2336da0b0b24a7e5c31b5b2575cb7197921dbb1c16cdefa5b4eba178be76d7f4",
+"size": 30968
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/terrain/weights.js",
@@ -1919,14 +1974,19 @@
 "size": 6700
 },
 {
+"path": "听我口令-win64/resources/app/game/src/view3d/units/armistice.js",
+"sha256": "e4b5e067c6d72f471d66c099ce83b121fb81b8cb7f24b600110e90bb59ea844c",
+"size": 3143
+},
+{
 "path": "听我口令-win64/resources/app/game/src/view3d/units/batch.js",
-"sha256": "5081740c7d1315283adb6b1b4cfb5fd69602f4226715e8be98b2f6b73c02fe50",
-"size": 12843
+"sha256": "4ed69912bf2283fda08648ef7522b7cbe668b6b6c19930e420d701e7cfa0515b",
+"size": 14074
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/close.js",
-"sha256": "459638031f0492fb3988f6b25748f9aad88f9c4e5eb39532c89510105b9d120e",
-"size": 4962
+"sha256": "99997142f01f4ae68981e24f20bae0d5a61e710f06d265cc35e500c5f401a5cd",
+"size": 4940
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/encounters.js",
@@ -1935,8 +1995,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/infantry.js",
-"sha256": "12e2056fdc83b95f518daafc15bb864ddb4ef4314ae7b1bb57b42e448ef8b22c",
-"size": 14998
+"sha256": "e807de1db3588453164bdc4e662ba336614f8c5c41c0217443948ffbee5d8ce4",
+"size": 16147
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/model.js",
@@ -1945,8 +2005,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/motion.js",
-"sha256": "e35ec866ffd092fc6c9b70e6b483db8dfaf1de46a1a9705aca801314b09c534f",
-"size": 16431
+"sha256": "b0027b1888717497e1d2520525f90691767981f89c8ed27ae6cee76bebca753b",
+"size": 20578
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/mounts.js",
@@ -1960,13 +2020,13 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/presence.js",
-"sha256": "58bd59be99065b787bd387cf493d5021f1e999a2f9bf2746ee54801391e0c082",
-"size": 6688
+"sha256": "89dcca6c253afec7600dfb3c5696943d3697ce34a7227e9a1182553a6d9ced7f",
+"size": 7043
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/vehicles.js",
-"sha256": "dea48473ca130ad7ef400fb575b8e527238989017728a03f0e63f2e270170839",
-"size": 23558
+"sha256": "bdec6e1acb39df4a81dc8db8610c0010b2ef3d5ab2a0856bb9609c09325e5b09",
+"size": 24045
 },
 {
 "path": "听我口令-win64/resources/app/game/src/view3d/units/wreck.js",
@@ -1975,13 +2035,13 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/afterAction.js",
-"sha256": "3c52a6e10e7dafba816b46b34cac82d6dbe0c216d3baeb6ef9ce2c42204e9397",
-"size": 3751
+"sha256": "f6f52ba2b5f92e02692e0a8ed66f0e161ffeffcfef18891c30807715daf03baf",
+"size": 3912
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/agreements.js",
-"sha256": "c7e2d245253d0cfa58e9dcb9f6315a35f12a3ae3c16bfd81d6304e960dec0dbf",
-"size": 5939
+"sha256": "9e0da6eae02d8346408a8bc51f43453becad40b1c4b7c264a9e20b9667c54df1",
+"size": 9422
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/capture.js",
@@ -1990,13 +2050,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/conversation.js",
-"sha256": "b89b47bba6a9fe0dc46c73e3154e5b5f0cde0e263f8f8c129c583b18a20b7cd0",
-"size": 33000
+"sha256": "7f1927aac811ac2828262c73682a233128b541f49cc05eaae744dd958272e091",
+"size": 32802
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/coordinated.js",
+"sha256": "ec56d00e501c32ee0c256d4d3cf6498c2047e4988736ddf5268d869a89a17b5f",
+"size": 3392
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/council.js",
-"sha256": "f367066256b5bb0e083fb6ceeb4df4a957985547cb9e10faefeb11d8617270e9",
-"size": 7449
+"sha256": "7cd1e7e5a4b3818cc5500b147acdd2156819f0f5c4830e91b762ec90d52918a4",
+"size": 7727
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/debrief.js",
@@ -2005,13 +2070,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/decision.js",
-"sha256": "fd9517c3e60bcc324f3dce04281277ee5f236613438c6611a06c31389ca46061",
-"size": 21633
+"sha256": "1a2862e8a9f0fa1a5bd6999227107c73ff18885f9a43f86d51772d8275cca53a",
+"size": 23618
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/dialogue.js",
-"sha256": "2456881b1eea6c5929f988f035b2d915a8106348e4e53cadec40dd1b0c027806",
-"size": 10684
+"sha256": "018f33fcc24dcd87a4af869e32f12cf9c9ae1d440ec2fb9e43d191ee198c7250",
+"size": 11376
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/dispatchMeaning.js",
+"sha256": "ad904637c2933fa86dcae574ba562ed04258dde4283e618ee68aa2301b8dd9b7",
+"size": 4883
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/ear.js",
@@ -2020,18 +2090,18 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/facts.js",
-"sha256": "0363530cac5cdf4126311b3038e2b0bb8a969dc448762e54807adc2e562cd86a",
-"size": 9593
+"sha256": "b61655a41d906faff136a9ee6356b5f046969a69c212635e852f9c8207590849",
+"size": 9698
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/features.js",
-"sha256": "f60101d96258862ad5fcaf0b56f3c545091818f530ba72faf895da2db0ea66f2",
-"size": 3680
+"sha256": "00386e3a3ec9b4c68f88cb808b652b7a92289c9f0e6a251c76915175c92c38e5",
+"size": 3906
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/field.js",
-"sha256": "a927b700e66597c27eb5fbbad6546969e50bd91dd939b808e715f3b559acc9d6",
-"size": 8825
+"sha256": "3a7f9f42c9e0fc2e94a38947e32a3dbbb965a76a95f1cf72dd9f075b0b235c63",
+"size": 9733
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/fieldFeatures.js",
@@ -2040,13 +2110,13 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/fieldLanguage.js",
-"sha256": "54405f60fc4e686bef21079d446791c576100f9e67ececfc76464f5423ddc30f",
-"size": 12534
+"sha256": "1ff029a6d992159c58c0c38f40377c098b437c5dc7c06866163354928ad371df",
+"size": 14166
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/fieldOrders.js",
-"sha256": "c90ea01b6aaa4a1eb1270f6e67bade99a3f173cf25bc48222db18681e33344e7",
-"size": 10915
+"sha256": "b132e0cac5db6fe8e08e320da63d6957ae32f516770956cd2678e62a67c39262",
+"size": 12003
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/fieldWeights.js",
@@ -2055,13 +2125,13 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/fireteam.js",
-"sha256": "bc9a5c54c0c10107842a1d659a625509bf24c5f388e384300738f81f1e32dbc2",
-"size": 4554
+"sha256": "23e8bc2fd43c9948a78f34687490ad16a6acfc9159f0cd3ea1b6768e2dc1a0bf",
+"size": 4966
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/incidents.js",
-"sha256": "8838f5d6c842f1d76a9231778a83db062a36cfa357f1fa2fc0a7303a806615f6",
-"size": 18873
+"sha256": "06e3c3d6706c226508399982ec8520a9a1c98793e3ebf48f28733bea4826563b",
+"size": 22730
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/intent.js",
@@ -2070,13 +2140,28 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/journal.js",
-"sha256": "ea8c51ec3f610df3dd61b6921a4ae3d0cd8e908d8cfaf3442af5e10887a8c3c6",
-"size": 15550
+"sha256": "ee191368c49ea828d9612defc0d76c5a434a88dc1049c12b435f3af9668aea98",
+"size": 15624
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/lexicon.js",
+"sha256": "422b90f62fb561a5c13fdc3d419bc29f4993aac9421040a847cca69bfa9bf9ad",
+"size": 4273
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/meaning.js",
+"sha256": "19cea7c502aa98f2772be9b629546beb9b888ae51f9b5474874735e4821e847c",
+"size": 24316
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/offline.js",
 "sha256": "b46bf50419cc925eadb24a40dcda20ebef990448fb981db189a262b7ff24f937",
 "size": 2270
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/pendingReply.js",
+"sha256": "932377a1b85a967f9e1c2196a19fd05180c632be341c5d36fdd0e0ddac1461d5",
+"size": 16811
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/people.js",
@@ -2090,13 +2175,23 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/phrasing.js",
-"sha256": "ba513462235523e8be21e3c6f1eebc375ae6a246773c853d52e1d991e664bb13",
-"size": 9562
+"sha256": "5accec5849f16a78fa51956b6baaa11db57856fa481c103e871b805130f86376",
+"size": 9519
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/replies.js",
-"sha256": "0fd04437e92d5b4495d8c126c36e054a7367194555510beea948305b82002c68",
-"size": 14230
+"sha256": "60b5b8d720c3a9c7522a50d4ae2a6cd9c1604bc316d99f615ff9573ade2010bb",
+"size": 14408
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/replyIntent.js",
+"sha256": "913462d18bf18541e38898c5d81dfc6c6b4e2d313bc30a1c939146298da18368",
+"size": 14596
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/reports.js",
+"sha256": "2cee429071b2d0b4056e79c0ff677a490912826a2759d76e723aa5b9a7740cf6",
+"size": 15363
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/resample.js",
@@ -2104,14 +2199,64 @@
 "size": 1342
 },
 {
+"path": "听我口令-win64/resources/app/game/src/voice/semanticFeatures.js",
+"sha256": "ee0e26724a21e1dd939cf252297ae1bd2f573b214c756110aba1eaed068a4eb4",
+"size": 12627
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/semanticWeights.js",
+"sha256": "da031b808c428523d4a1409a24834d529cfd9a5b47b770ffe2f674f0dcf9e75f",
+"size": 5517957
+},
+{
 "path": "听我口令-win64/resources/app/game/src/voice/situation.js",
-"sha256": "b3b77daf4531592240131b2a70138558784fa42d0568b14bbb9182879fe78c2d",
-"size": 5308
+"sha256": "e25f4be75076235371ebc6f60e5e92dbce6368cedb48e0947c34db754da3ea73",
+"size": 5351
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/spokenOrders.js",
+"sha256": "6ec614597775f59e8b4dfbb51645c371ee81f981c4333de30fc16a44e38efcf2",
+"size": 17341
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/stories.js",
+"sha256": "fc6205b44ad32db83fac45a776eae1899183bfef99062dc36d1ee49becda01f1",
+"size": 19955
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/storyBonds.js",
+"sha256": "bd453c6e039dc2b047f82dd71e9e3f0609edd635d1af58c7f4dd7e32102539cd",
+"size": 5924
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/storyChoices.js",
+"sha256": "8db73b45565beb0c8cf1f3a72532b6da3eac23e8d8ef7bc45e0ae57d27352e52",
+"size": 2009
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/storySites.js",
+"sha256": "4aa31fb4fdba366db3d8717bc893881af17af6264564938d7a86894202f45010",
+"size": 16985
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/tactics.js",
+"sha256": "b76662664707b552061bbf64ad9a3447c8405aa23d2e544eeb8c9d490bd60fe6",
+"size": 8562
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/topics.js",
 "sha256": "0c0929caf042502c8ca9f96272d3ba70980c9ac576a4f1a3a564d448de691972",
 "size": 9305
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/turn.js",
+"sha256": "d9be50092de972eeb9344a726b8c1d92f86b4971ecdf6355563087870c2ce6d7",
+"size": 9044
+},
+{
+"path": "听我口令-win64/resources/app/game/src/voice/turningPoint.js",
+"sha256": "ad4cb64e824708c68ec73a44b3b28b6b09ee7bbc36b9687082bb6ed6663ee811",
+"size": 2197
 },
 {
 "path": "听我口令-win64/resources/app/game/src/voice/web.js",
@@ -2120,13 +2265,13 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/actions.js",
-"sha256": "91b4661461c42f7b0391020e2920480099965ab8b3d84a214c72e359e648b1e7",
-"size": 3863
+"sha256": "8e93393b443873c7b3731bb2a7186dabec901a36ae0f9ca2925ad2730cb5a18d",
+"size": 4069
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/combat.js",
-"sha256": "cb8c33718370a9a92a0bf878fe90c56f000db2b746364f6f4a9c9b3e6c99632a",
-"size": 13390
+"sha256": "e90d4c070814d56a3d81a8efcf0ba0a0cba809256f7a8f8d0f8fb441f6e4f230",
+"size": 13623
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/common.js",
@@ -2135,8 +2280,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/core.js",
-"sha256": "6f29a2b0f28b44f8efc1108368fc720e3341b536c3ddd98e13c47288da2ff651",
-"size": 41545
+"sha256": "2d6e13d3cbdcf21ccec9db8a5e9493bfb6f080cf80d6cfe94af447e2223f78ec",
+"size": 44114
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/economy.js",
@@ -2145,8 +2290,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/fieldCare.js",
-"sha256": "dcde0505322a3682d7b2f91e0cbc1b662398d93d5d49770cd01c12168a7d9542",
-"size": 1071
+"sha256": "db63628e04d6817cfbc6af77f3ffb10a9c89b6442bdc6573f8f219d2e2f80fd5",
+"size": 1217
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/fireControl.js",
@@ -2185,8 +2330,8 @@
 },
 {
 "path": "听我口令-win64/resources/app/game/src/world/structures.js",
-"sha256": "32c842f196b1cf9ed8a2cb46f570a64ae6dde429b9e6502cce7371b5ec031d1b",
-"size": 20494
+"sha256": "db5bd633135660c62e27372ec30aced29a84dd3ee441a8f959be8095d8e7593e",
+"size": 20701
 },
 {
 "path": "听我口令-win64/resources/app/game/vendor/three/LICENSE",
