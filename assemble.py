@@ -5,7 +5,7 @@ src, out = sys.argv[1:3]
 local = sys.argv[3] if len(sys.argv) > 3 else None
 digest = lambda b: hashlib.sha256(b).hexdigest()
 manifest = json.load(open(os.path.join(src, 'manifest.json'), encoding='utf-8'))
-need = {f['sha256'] for f in manifest['files']}
+need = {f['sha256'] for f in manifest['files']} | {f['base'] for f in manifest['files'] if 'base' in f}
 pool = {}
 
 def keep(data):
@@ -35,7 +35,17 @@ for item in manifest['sources']:
                     keep(t.extractfile(m).read())
 with zipfile.ZipFile(os.path.join(src, 'payload.zip')) as z:
     for i in z.infolist():
-        keep(z.read(i))
+        if '.' not in i.filename:
+            keep(z.read(i))
+    for f in manifest['files']:
+        if 'base' in f and f['sha256'] not in pool:
+            data = bytearray(pool[f['base']])
+            for at in f['patch']:
+                part = z.read(f['sha256'] + '.' + str(at))
+                data[at:at + len(part)] = part
+            if digest(bytes(data)) != f['sha256']:
+                sys.exit('补丁结果不符：' + f['path'])
+            pool[f['sha256']] = bytes(data)
 missing = [f['path'] for f in manifest['files'] if f['sha256'] not in pool]
 if missing:
     sys.exit('缺少文件：' + '、'.join(missing[:10]))
